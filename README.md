@@ -7,9 +7,9 @@ Official site of **Bucket Rush Games**, the indie studio behind **Basketball: Bu
 | File | Purpose |
 |---|---|
 | `index.html` | Studio home page: https://bucketrushgames.github.io |
+| `privacy.html` | Privacy policy (Turkish and English): https://bucketrushgames.github.io/privacy.html |
 | `app-ads.txt` | Authorized ad sellers ([IAB app-ads.txt](https://iabtechlab.com/ads-txt/)) for Google AdMob |
 
-## Links
+## Contact
 
-- Privacy policy: https://claude.ai/artifact/LTDnPqSjBFy3iwBPBDgy6U
-- Contact: bucketrushgames@gmail.com
+bucketrushgames@gmail.com
